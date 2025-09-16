@@ -1,0 +1,10 @@
+project_id = "sinuous-branch-467306-r8"
+region = "us-central1"
+zoner = "us-central1-a"
+vpc_name = "gowtham-custom-vpc"
+subnet_ip = "192.0.0.0/14"
+subnet_name = "custom-subnet"
+vm_name = "gowtham-vpc"
+machine_type = "e2-medium"
+image = "debian-12"
+

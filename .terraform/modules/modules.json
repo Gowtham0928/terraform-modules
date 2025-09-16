@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"subnetwork_config","Source":"./subnet","Dir":"subnet"},{"Key":"vm_config","Source":"./gce","Dir":"gce"},{"Key":"vpc_config","Source":"./vpc","Dir":"vpc"}]}
